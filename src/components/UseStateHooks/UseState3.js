@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { Link } from 'react-router-dom';
 
 const UseState3 = () => {
   const array =["Aadi", "Singh", "Rajpoot", "Mathura"];
@@ -13,6 +14,13 @@ const UseState3 = () => {
     }
   return ( //2
     <>
+      <div>
+      <Link to='/'>Back to Home</Link>
+      <Link to='/UseState1'>UseState1</Link>
+      <Link to='/UseState2'>UseState2</Link>
+      {/* <Link to='/UseState3'>UseState3</Link> */}
+      <Link to='/UseEffect1'>UseEffect1</Link>
+      </div>
       <ol>
         {arr.map((item, index) => {
           return <li key={index}>{item}</li>
